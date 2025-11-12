@@ -1,0 +1,42 @@
+{
+  "name": "twitter-airdrop-scanner",
+  "version": "1.0.0",
+  "description": "A Twitter airdrop scanner that verifies user posts and distributes tokens on Solana",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "scan": "bun run src/scanner.ts",
+    "distribute": "bun run src/distribute.ts",
+    "retry": "bun run src/retry-failed.ts",
+    "twitter": "bun run src/twitter-summary.ts",
+    "check": "bun run src/check-eligibility.ts",
+    "balance": "bun run scripts/check-balance.ts",
+    "verify-config": "bun run scripts/verify-config.ts",
+    "convert-keypair": "bun run scripts/convert-keypair.ts",
+    "phantom-to-key": "bun run scripts/phantom-to-key.ts"
+  },
+  "keywords": [
+    "twitter",
+    "airdrop",
+    "solana",
+    "crypto",
+    "token-distribution"
+  ],
+  "author": "cjft",
+  "license": "MIT",
+  "dependencies": {
+    "@scure/bip32": "^2.0.1",
+    "@scure/bip39": "^2.0.1",
+    "@solana/spl-token": "^0.4.14",
+    "@solana/web3.js": "^1.98.4",
+    "bs58": "^6.0.0",
+    "dotenv": "^17.2.3",
+    "twitter-api-v2": "^1.27.0",
+    "zod": "^4.1.12"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "typescript": "^5.9.3"
+  }
+}
